@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WeatherWise - Smart Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Weather Container -->
+      <div class="weather-container">
+        <div class="weather-card">
+          <div class="header">
+            <h1><i class="fas fa-cloud-sun"></i> WeatherWise</h1>
+            <p>Your intelligent weather companion</p>
+          </div>
+
+          <div class="search-section">
+            <div class="search-box">
+              <i class="fas fa-search search-icon"></i>
+              <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+              />
+              <button id="getWeatherButton">
+                <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+
+            <div class="date-section">
+              <label for="dateInput">
+                <i class="fas fa-calendar-alt"></i>
+                Select Date:
+              </label>
+              <input type="date" id="dateInput" />
+            </div>
+          </div>
+
+          <div id="weatherResult" class="weather-result">
+            <div class="weather-placeholder">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>Search for a city to see the weather</p>
+            </div>
+          </div>
+
+          <div class="footer">
+            <p>Powered by wttr.in | WeatherWise</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cities Container -->
+      <div class="cities-container">
+        <div class="cities-card">
+          <div class="cities-header">
+            <h2><i class="fas fa-city"></i> Nearby Cities Weather</h2>
+            <p>Weather conditions in nearby cities</p>
+          </div>
+
+          <div id="rainResults" class="rain-results">
+            <div class="cities-placeholder">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>
+                Search for a city in the weather section to see nearby cities
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
